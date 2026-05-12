@@ -1,0 +1,104 @@
+{
+    "1": {
+        "username": "Lwin Min Myat",
+        "passcode": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "amount": 4500,
+        "transactions": [
+            {
+                "type": "deposited",
+                "amount": 1000,
+                "time": "2026-05-12 , 13:04:23"
+            },
+            {
+                "type": "withdrawn",
+                "amount": 1500,
+                "time": "2026-05-12 , 13:04:34"
+            },
+            {
+                "type": "transfer_sent",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:04:56",
+                "transfered_to": "Bob"
+            },
+            {
+                "type": "transfer_received",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:05:58",
+                "transfered_from": "Bob"
+            },
+            {
+                "type": "transfer_received",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:06:47",
+                "transfered_from": "Nick"
+            }
+        ],
+        "role": "user"
+    },
+    "2": {
+        "username": "Bob",
+        "passcode": "dec58ab7d7f9fb6bd366cea633274ef3632f8eaa823bf811c14bed255d60e339",
+        "amount": 1000,
+        "transactions": [
+            {
+                "type": "transfer_received",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:04:56",
+                "transfered_from": "Lwin Min Myat"
+            },
+            {
+                "type": "withdrawn",
+                "amount": 3000,
+                "time": "2026-05-12 , 13:05:25"
+            },
+            {
+                "type": "deposited",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:05:31"
+            },
+            {
+                "type": "transfer_sent",
+                "amount": 1000,
+                "time": "2026-05-12 , 13:05:45",
+                "transfered_to": "Nick"
+            },
+            {
+                "type": "transfer_sent",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:05:58",
+                "transfered_to": "Lwin Min Myat"
+            }
+        ],
+        "role": "user"
+    },
+    "3": {
+        "username": "Nick",
+        "passcode": "5c55b2aa0e6de1a2eb38e3e4f0ec5319759afbf628fa200d44f043c9aa13052d",
+        "amount": 3000,
+        "transactions": [
+            {
+                "type": "transfer_received",
+                "amount": 1000,
+                "time": "2026-05-12 , 13:05:45",
+                "transfered_from": "Bob"
+            },
+            {
+                "type": "withdrawn",
+                "amount": 4000,
+                "time": "2026-05-12 , 13:06:30"
+            },
+            {
+                "type": "transfer_sent",
+                "amount": 2000,
+                "time": "2026-05-12 , 13:06:47",
+                "transfered_to": "Lwin Min Myat"
+            },
+            {
+                "type": "deposited",
+                "amount": 3000,
+                "time": "2026-05-12 , 13:06:53"
+            }
+        ],
+        "role": "user"
+    }
+}
